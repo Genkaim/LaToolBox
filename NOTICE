@@ -1,0 +1,10 @@
+License scope
+=============
+
+The MIT + NO CLAUDE License (MITNC-1.0) in the root LICENSE applies, to the
+extent permitted by law, to the original code in this repository for which
+the author holds copyright.
+
+Bundled third-party components, including the Tesseract.js / Tesseract OCR
+files under js/ and tessdata/, keep their own upstream licenses and notices.
+They are not relicensed by the root LICENSE.
